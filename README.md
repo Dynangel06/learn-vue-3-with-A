@@ -1,4 +1,4 @@
-# learn-vue-3-with-bingyang
+# learn-vue-3-with-bingyang (code along video 1-14)
 
 This template should help get you started developing with Vue 3 in Vite.
 
